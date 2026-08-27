@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# honeypot capture logs (contain submitted credentials and access data)
+/logs/events.json
